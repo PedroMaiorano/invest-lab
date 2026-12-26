@@ -19,5 +19,5 @@ A versão da internet não tem servidor. O navegador baixa o motor Python (Pyodi
 ## Cuidados
 
 - O GitHub desliga tarefas agendadas depois de 60 dias sem mudança no repositório. Ele avisa por e-mail; basta clicar em Enable.
-- Ainda não testado: se o Banco Central e os bancos respondem aos computadores do GitHub, que ficam fora do Brasil. Se um falhar, vale o dado da véspera. Se o CDI ou o Tesouro passarem de 12 dias, nada é publicado e a versão anterior continua no ar.
+- A coleta roda em Windows porque o Linux do GitHub não reconhece os certificados de Caixa, Bradesco, Sicoob e outros. Banco que falhar aparece no registro da execução. Se o CDI ou o Tesouro passarem de 12 dias, nada é publicado e a versão anterior continua no ar.
 - Limpar os dados do navegador apaga o que você cadastrou. "Levar para outro aparelho" gera uma cópia.
