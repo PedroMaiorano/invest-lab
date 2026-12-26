@@ -1,0 +1,7 @@
+# Suas ofertas e o cache de dados ficam só no seu computador
+dados/*
+!dados/.gitkeep
+__pycache__/
+*.pyc
+.claude/settings.local.json
+site/

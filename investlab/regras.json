@@ -1,0 +1,50 @@
+{
+  "_leia": "Regras fiscais e de mercado com data de vigência. Mude aqui, nunca no código. 'conferido' traz a data e a fonte da última checagem; null = ainda não conferido em fonte.",
+  "atualizado_em": "2026-12-26",
+  "ir_regressivo": {
+    "faixas": [[180, 0.225], [360, 0.20], [720, 0.175], [null, 0.15]],
+    "conferido": "2026-12-26, gov.br/investidor e Seu Dinheiro (MP 1.303 caducou: tabela mantida)"
+  },
+  "ir_incentivado": {
+    "vigencias": [
+      {"emissao_ate": "2026-12-31", "aliquota": 0.0},
+      {"emissao_ate": null, "aliquota": 0.05}
+    ],
+    "criterio": "Vale a data mais tardia entre emissão e integralização (pagamento).",
+    "conferido": "2026-12-26, Lei 15.588/2026 (LCI, LCA, CRI, CRA e LIG); texto lido em resumos da imprensa; regulamentação da Receita pendente"
+  },
+  "iof": {"conferido": "2026-12-26, Decreto 6.306/2007 (tabelas do Banrisul e Brasil Indicadores)"},
+  "iof_dias": [96,93,90,86,83,80,76,73,70,66,63,60,56,53,50,46,43,40,36,33,30,26,23,20,16,13,10,6,3,0],
+  "fgc": {
+    "limite_emissor": 250000, "limite_global_4_anos": 1000000,
+    "espera_dias": 62,
+    "conferido": "2026-12-26, FGC (material de dez/2025). 62 dias foi o tempo observado no caso Master, não um prazo oficial"
+  },
+  "custodia_tesouro": {"taxa": 0.002, "isencao_selic": 10000, "conferido": "2026-12-26, B3"},
+  "copom": {"2027": ["2027-01-27", "2027-03-17", "2027-04-28", "2027-06-16", "2027-08-04", "2027-09-22", "2027-10-27", "2027-12-08"], "conferido": "2026-12-26, Comunicado BCB 45.452 (via CNN Brasil e InvestNews). A taxa vale a partir do dia útil seguinte. Ano sem calendário usa as mesmas datas do último conhecido"},
+  "poupanca": {"selic_gatilho": 0.085, "fixo_mes": 0.005, "fracao_selic": 0.70, "conferido": "2026-12-26, Nubank e Seu Dinheiro"},
+  "basileia": {"minimo": 0.105, "confortavel": 0.13, "conferido": "2026-12-26, A Gazeta e Nord; outras fontes citam 11%", "nota": "10,5% = 8% + adicional de conservação de 2,5%. Bancos S1 e cooperativas têm exigências diferentes. 13% é escolha deste lab, não norma."},
+  "renda_variavel": {
+    "acao":   {"nome": "Ação",   "ir": 0.15, "isencao_venda_mes": 20000},
+    "etf":    {"nome": "ETF de ações", "ir": 0.15, "isencao_venda_mes": 0},
+    "fii":    {"nome": "FII",    "ir": 0.20, "isencao_venda_mes": 0},
+    "cripto": {"nome": "Cripto", "ir": 0.15, "isencao_venda_mes": 35000},
+    "conferido": "2026-12-26, Seu Dinheiro. Um blog contábil cita 17,5% para ETF, mas essa alíquota era da MP 1.303, que perdeu validade"
+  },
+  "produtos": {
+    "CDB":        {"nome": "CDB", "trib": "regressivo", "fgc": true,  "emissor": "banco"},
+    "RDB":        {"nome": "RDB", "trib": "regressivo", "fgc": true,  "emissor": "banco"},
+    "LC":         {"nome": "Letra de câmbio (LC)", "trib": "regressivo", "fgc": true, "emissor": "banco"},
+    "LCI":        {"nome": "LCI", "trib": "incentivado", "fgc": true,  "emissor": "banco", "prazo_min_meses": 6, "prazo_min_meses_ipca": 36, "conferido": "2026-12-26, Resolução CMN 5.215/2025 (B3 e Money Times)"},
+    "LCA":        {"nome": "LCA", "trib": "incentivado", "fgc": true,  "emissor": "banco", "prazo_min_meses": 6, "prazo_min_meses_ipca": 12, "conferido": "2026-12-26, Resolução CMN 5.215/2025 (B3 e Money Times)"},
+    "LCD":        {"nome": "Letra de crédito do desenvolvimento (LCD)", "trib": "isento", "fgc": true, "emissor": "banco", "prazo_min_meses": 12, "conferido": "2026-12-26, Lei 14.937/2024"},
+    "LIG":        {"nome": "Letra imobiliária garantida (LIG)", "trib": "incentivado", "fgc": false, "emissor": "banco", "prazo_min_meses": 24, "conferido": "2026-12-26, Resolução CMN 5.001/2022 (é prazo médio ponderado)"},
+    "LF":         {"nome": "Letra financeira (LF)", "trib": "regressivo", "fgc": false, "emissor": "banco", "prazo_min_meses": 24, "valor_min": 50000, "conferido": "2026-12-26, B3 (prazo) e lâmina do Santander (valor); vale para a LF não subordinada"},
+    "CRI":        {"nome": "CRI", "trib": "incentivado", "fgc": false, "emissor": "securitizadora"},
+    "CRA":        {"nome": "CRA", "trib": "incentivado", "fgc": false, "emissor": "securitizadora"},
+    "DEB_INC":    {"nome": "Debênture incentivada", "trib": "isento", "fgc": false, "emissor": "empresa"},
+    "DEB":        {"nome": "Debênture comum", "trib": "regressivo", "fgc": false, "emissor": "empresa"},
+    "TESOURO":    {"nome": "Tesouro Direto", "trib": "regressivo", "fgc": false, "emissor": "tesouro"},
+    "POUPANCA":   {"nome": "Poupança", "trib": "isento", "fgc": true, "emissor": "banco"}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_leia": "Valores reais lidos nas APIs em 26/12/2026. Só entram em cena se não houver internet nem cache; o painel avisa quando isso acontece.",
+  "data": "2026-12-26",
+  "selic": 0.1375, "cdi": 0.1365, "tr_mes": 0.001686, "ipca12": 0.055593, "dolar": 5.6779,
+  "focus_selic": {"2027": 0.1275, "2028": 0.11, "2029": 0.105, "2030": 0.10, "2031": 0.10},
+  "focus_ipca": {"2026": 0.052028, "2027": 0.053765, "2028": 0.040728, "2029": 0.04, "2030": 0.0395}
+}
