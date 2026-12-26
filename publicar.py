@@ -129,6 +129,10 @@ def baixa_tudo():
     r = servidor.atualizar()
     b = fontes.banco_hist(next(iter(fontes.bancos_busca("BANCO")), None))
     print("Histórico de bancos:", len(b), "trimestres. Falhas:", [f"{x['fonte']}: {x['erro']}" for x in r["falhas"]] or "nenhuma")
+    i = fontes._meta("mercado:v3")[1] or {}
+    print(f"Bancos no Open Finance: {i.get('bancos', 0)} de {i.get('consultados', 0)} com taxas. Não responderam: {len(i.get('falhou') or [])}")
+    for f in i.get("falhou") or []:
+        print("  -", f["marca"], "|", f["erro"])
 
 
 if __name__ == "__main__":
